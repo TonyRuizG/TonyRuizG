@@ -36,15 +36,14 @@ The website for my Shotokan karate academy in Santa Bárbara, Heredia, Costa Ric
 
 **What it does today:**
 
-- Three pages: home, our dojo (history, values, teaching method) and an extracurricular karate program for schools and institutions.
-- Class schedules, location with Google Maps and Waze links, and a FAQ.
-- A contact form that turns the visitor's details into a ready-to-send WhatsApp message.
-- A review script that checks the generated site for broken links, missing images, alt text and SEO tags.
+- Information about the academy, its teaching approach and its karate program for schools.
+- Class schedules, directions and answers to common questions.
+- A contact form that prepares a WhatsApp message with the visitor's details.
 
-**Stack:** HTML, CSS and plain JavaScript in the browser. Node.js runs a small build script with no dependencies that assembles the pages, shared parts and JSON data into a static site. It is a build tool, not a server. Hosted on Cloudflare Workers and published automatically from GitHub.
+Built with HTML, CSS and JavaScript, with a Node.js build process and deployment on Cloudflare Workers.
 
 <p>
-  <a href="https://dojo-kokoro-web.anthony-ruiz-g22.workers.dev"><img src="https://img.shields.io/badge/Live_site-272F6A?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNiAxNic%2BPGNpcmNsZSBjeD0nOCcgY3k9JzgnIHI9JzYnIGZpbGw9JyM3OUM4QTInLz48L3N2Zz4%3D" alt="Visit the live site" /></a>
+  <a href="https://dojo-kokoro-web.anthony-ruiz-g22.workers.dev"><img src="assets/live-site.svg" alt="Visit the live site" /></a>
   <a href="https://github.com/TonyRuizG/dojo-kokoro-web"><img src="https://img.shields.io/badge/Source_code-272F6A?style=for-the-badge" alt="View the source code" /></a>
 </p>
 
@@ -56,20 +55,18 @@ The website for my Shotokan karate academy in Santa Bárbara, Heredia, Costa Ric
       <h3>Project Hail Mary</h3>
       <img src="https://img.shields.io/badge/exploring-12182D?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNiAxNic%2BPGNpcmNsZSBjeD0nOCcgY3k9JzgnIHI9JzYnIGZpbGw9JyNBQUI2Q0MnLz48L3N2Zz4%3D" alt="Status: exploring" />
       <p>A personal assistant inspired by JARVIS: something I could talk to by voice and, over time, connect to everyday tasks.</p>
-      <p><sub>An idea I'm exploring. No code, integrations or stack yet.</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>Kokoro Manager</h3>
       <img src="https://img.shields.io/badge/planned-12182D?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNiAxNic%2BPGNpcmNsZSBjeD0nOCcgY3k9JzgnIHI9JzYnIGZpbGw9JyNGNkYzRUEnLz48L3N2Zz4%3D" alt="Status: planned" />
       <p>A tool to keep track of attendance and athlete progression at Dojo Kokoro.</p>
-      <p><sub>Planned. Not started yet.</sub></p>
     </td>
   </tr>
 </table>
 
 ## Tools & learning
 
-I'm learning these by building, one project at a time. They are tools I use and study, not skills I claim to have mastered.
+Currently learning and applying these technologies through practical projects.
 
 <p>
   <picture>
