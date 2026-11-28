@@ -73,7 +73,7 @@ I'm learning these by building, one project at a time. They are tools I use and 
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,py,php,bash,nodejs,git,github,cloudflare&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cpy%2Cphp%2Cbash%2Cnodejs%2Cgit%2Cgithub%2Ccloudflare&theme=dark" />
     <img src="https://skillicons.dev/icons?i=html,css,js,py,php,bash,nodejs,git,github,cloudflare&theme=light" alt="HTML, CSS, JavaScript, Python, PHP, Bash, Node.js, Git, GitHub and Cloudflare icons" />
   </picture>
 </p>
