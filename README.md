@@ -59,7 +59,7 @@ The website for my Shotokan karate academy in Santa Bárbara, Heredia, Costa Ric
       <p><sub>An idea I'm exploring. No code, integrations or stack yet.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Kokoko Manager</h3>
+      <h3>Kokoro Manager</h3>
       <img src="https://img.shields.io/badge/planned-12182D?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNiAxNic%2BPGNpcmNsZSBjeD0nOCcgY3k9JzgnIHI9JzYnIGZpbGw9JyNGNkYzRUEnLz48L3N2Zz4%3D" alt="Status: planned" />
       <p>A tool to keep track of attendance and athlete progression at Dojo Kokoro.</p>
       <p><sub>Planned. Not started yet.</sub></p>
